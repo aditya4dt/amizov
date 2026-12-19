@@ -1,5 +1,7 @@
 # Amazon Delivery Time Prediction
 
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)](https://amizov.streamlit.app/)
+
 A machine learning project and Streamlit web application that predicts delivery time (in minutes) using order details, agent metadata, location coordinates (Haversine distance), weather, traffic, area, vehicle, and product category.
 
 ## Project Structure
