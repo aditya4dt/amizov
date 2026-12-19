@@ -1,0 +1,22 @@
+{
+  "best_model": "Random Forest",
+  "dataset_rows_raw": 43739,
+  "dataset_rows_clean": 43648,
+  "metrics": {
+    "Ridge Regression": {
+      "MAE": 26.3534,
+      "RMSE": 33.4183,
+      "R2": 0.5887
+    },
+    "Gradient Boosting": {
+      "MAE": 17.7072,
+      "RMSE": 22.7517,
+      "R2": 0.8094
+    },
+    "Random Forest": {
+      "MAE": 17.0567,
+      "RMSE": 22.124,
+      "R2": 0.8197
+    }
+  }
+}
